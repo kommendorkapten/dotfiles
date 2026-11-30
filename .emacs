@@ -294,7 +294,8 @@
  '(speedbar-frame-parameters
    '((minibuffer) (width . 20) (border-width . 0) (menu-bar-lines . 0)
      (tool-bar-lines . 0) (unsplittable . t)))
- '(text-mode-hook '(turn-on-auto-fill text-mode-hook-identify)))
+ '(text-mode-hook '(turn-on-auto-fill text-mode-hook-identify))
+ '(warning-suppress-log-types '((unlock-file))))
 
 
 (custom-set-faces

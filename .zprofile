@@ -9,7 +9,7 @@ SOFTHSM2_CONF=${HOME}/code/lsigstore/softhsm2.conf
 PROMPT="%n@%m:%~ %# "
 GPG_TTY=$(tty)
 
-# Restore emacs key bindings. EDITOR=vi breaks this.
+# Restore emacs key bindings.
 bindkey -e
 
 alias ls='ls -F'
